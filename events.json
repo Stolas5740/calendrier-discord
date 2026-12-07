@@ -1233,5 +1233,94 @@
         "time": "03:00"
       }
     ]
+  },
+  {
+    "name": "🟢 Circoloco Madrid",
+    "color": "green",
+    "url": "https://discord.com/channels/1500876542333681774/1579185128469434510/1579185404945637437",
+    "slots": [
+      {
+        "date": "2026-12-08",
+        "time": "12:00"
+      }
+    ]
+  },
+  {
+    "name": "⚪ Circoloco Madrid — clôture inscription",
+    "color": "white",
+    "url": "https://discord.com/channels/1500876542333681774/1579185128469434510/1579185404945637437",
+    "slots": [
+      {
+        "date": "2026-12-08",
+        "time": "10:00"
+      }
+    ]
+  },
+  {
+    "name": "🟠 Lennon Stella — Sleeping Lion Tour",
+    "color": "orange",
+    "url": "https://discord.com/channels/1500876542333681774/1578477005786063000",
+    "slots": [
+      {
+        "date": "2026-12-08",
+        "time": "16:00"
+      },
+      {
+        "date": "2026-12-11",
+        "time": "16:00"
+      }
+    ]
+  },
+  {
+    "name": "🟢 Ella Langley — UK & Irlande",
+    "color": "green",
+    "url": "https://discord.com/channels/1500876542333681774/1578194592329896086",
+    "slots": [
+      {
+        "date": "2026-12-08",
+        "time": "10:00"
+      },
+      {
+        "date": "2026-12-10",
+        "time": "10:00"
+      }
+    ]
+  },
+  {
+    "name": "⚪ Ella Langley UK & Irlande — clôture inscription",
+    "color": "white",
+    "url": "https://discord.com/channels/1500876542333681774/1578194592329896086",
+    "slots": [
+      {
+        "date": "2026-12-08",
+        "time": "00:59"
+      }
+    ]
+  },
+  {
+    "name": "🟡 Ella Langley — Amérique du Nord",
+    "color": "yellow",
+    "url": "https://discord.com/channels/1500876542333681774/1578193292628066435/1578194910417387591",
+    "slots": [
+      {
+        "date": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "name": "🟠 Treaty Oak Revival — Best Behavior",
+    "color": "orange",
+    "url": "https://discord.com/channels/1500876542333681774/1578199855283699712",
+    "slots": [
+      {
+        "date": "2026-12-09"
+      },
+      {
+        "date": "2026-12-10"
+      },
+      {
+        "date": "2026-12-11"
+      }
+    ]
   }
 ]
